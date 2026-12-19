@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Albert Jeremiah Udo Academic and Professional Porfolio.">
+<meta name="author" content="Albert Udo">
+<title>Contact | Albert Jeremiah Udo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="albertportfolio.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-bar">
+      <a class="logo" href="home.html" aria-label="AJU, go to Home page">AJU</a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <svg width="22" height="16" viewBox="0 0 22 16" aria-hidden="true" focusable="false">
+          <path d="M1 2h20M1 8h20M1 14h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/>
+        </svg>
+      </button>
+    </div>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+    <ul>
+      <li><a href="home.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="educationandexperience.html">Education and Experience</a></li>
+      <li><a href="researchandpublications.html">Research and Publications</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+     </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="container">
+
+  <div class="page-head">
+    <div class="lab">Contact</div>
+    <h1>Let's collaborate</h1>
+  </div>
+  <p>I welcome research and professional collaboration. Send a message, or reach me directly.</p>
+<div class="contact-lines">
+  <div>Email: albertjere70@gmail.com</div>
+<div><a href="https://www.linkedin.com/in/albert-jeremiah-a47083101">LinkedIn</a></div>
+</div>
+
+<form class="form" id="contact-form" novalidate>
+  <div class="field">
+    <label for="name">Name (required)</label>
+    <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="name-err">
+    <div class="error-msg" id="name-err"><span class="error-icon" aria-hidden="true">!</span>Please enter your name.</div>
+  </div>
+  <div class="field">
+    <label for="email">Email (required)</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="email-err">
+    <div class="error-msg" id="email-err"><span class="error-icon" aria-hidden="true">!</span>Please enter a valid email address, e.g. name@example.com</div>
+  </div>
+  <div class="field">
+    <label for="message">Message (required)</label>
+    <textarea id="message" name="message" placeholder="Hello Albert, I'd like to discuss..." required aria-describedby="message-err"></textarea>
+    <div class="error-msg" id="message-err"><span class="error-icon" aria-hidden="true">!</span>Please write a message of at least 10 characters.</div>
+  </div>
+  <button class="btn" type="submit">Send message</button>
+  <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+</form>
+
+<section class="online-presence">
+    <h2>Connect With Me</h2>
+    <p>Kindly visit my blog and professional platforms to explore my portfolio, research, publications, and professional experience.</p>
+  <div class="social-links">
+    <a href="https://albertudowebui.blogspot.com/">Blog</a>
+    <a href="https://orcid.org/0009-0004-7905-5254">ORCID ID</a>
+    <a href="https://www.linkedin.com/in/albert-jeremiah-a47083101">LinkedIn</a>
+    <a href="https://www.researchgate.net/profile/Albert-Udo-2">Research Gate</a>
+    <a href="https://scholar.google.com/citations?user=aH0c9K6OzrUC&hl=en">Google Scholar</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <a class="logo" href="home.html" aria-label="AJU, go to Home page">AJU</a>
+    <span>&copy; Albert Jeremiah Udo</span>
+  </div>
+</footer>
+
+<script src="nav.js" defer></script>
+<script src="contact.js" defer></script>
+
+</body>
+</html>
