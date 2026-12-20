@@ -45,10 +45,10 @@
 
 <div class="page-head">
   <div class="lab">Projects</div>
-  <h1>GIS and practical work</h1>
+  <h1>Selected projects</h1>
 </div>
 
-<div class="card-grid three-lg">
+<div class="card-grid four">
   <article class="card project-card">
    <div class="card-img">
   <iframe
@@ -82,22 +82,45 @@
       <h2>SDG 15: Life on Land Using Geospatial Information to Monitor Forest Cover Change in Okomu National Park, Nigeria</h2>
       <p class="s">A StoryMap published on Esri ArcGIS Online</p>
       <a class="btn" href="https://arcg.is/1Ku1m14">View StoryMap</a>
+      <a class="btn" href="sdg15-okomu-forest-cover-essay.pdf" target="_blank" rel="noopener">Read the essay (PDF)</a>
     </div>
   </article>
- <article class="card project-card">
+<article class="card project-card">
   <div class="card-img">
-    <img src="brickfieldmap.jpg" alt="Brickfield Park Features and Amenities Survey map showing surveyed features and amenities">
+    <img src="brickfieldmap.jpg" loading="lazy" alt="Brickfield Park Features and Amenities Survey map showing surveyed features and amenities">
   </div>
   <div class="card-body">
     <div class="chips">
       <span class="chip chip-sand">Web map</span>
       <span class="chip chip-sand">ArcGIS Online</span>
+      <span class="chip chip-sand">Dashboard</span>
       <span class="chip chip-sand">Field survey</span>
-      </div>
+    </div>
     <h2>A Survey of Public Park Amenities: Tender Proposal and Field-to-Office Workflow for Dublin City Council</h2>
     <p class="s">Park Name: Brickfield Park, Dublin</p>
     <a class="btn" href="https://tudublin.maps.arcgis.com/apps/mapviewer/index.html?webmap=a56eeed523e24aeda246b0a0c2a6575a" target="_blank" rel="noopener">Open full map in ArcGIS</a>
+    <a class="btn" href="https://www.arcgis.com/apps/dashboards/6c49d1d6fb26438a96a15df527e0fa27" target="_blank" rel="noopener">View ArcGIS Dashboard</a>
+    <a class="btn" href="brickfield-park-survey-report.pdf" target="_blank" rel="noopener">Read the report (PDF)</a>
   </div>
+</article>
+<article class="card project-card">
+    <div class="card-img">
+      <img src="kerry-suitability.jpg" width="1200" height="1400" loading="lazy"
+           alt="Map of County Kerry ranked from Low to Very high suitability for onshore wind farms, with excluded land shown separately">
+    </div>
+    <div class="card-body">
+      <div class="chips">
+        <span class="chip chip-sand">GIS</span>
+        <span class="chip chip-sand">Multi-criteria analysis</span>
+        <span class="chip chip-sand">ModelBuilder</span>
+        <span class="chip chip-sand">ArcGIS Pro</span>
+      </div>
+      <h2>Wind Farm Site Suitability Analysis for County Kerry</h2>
+      <p class="s">MSc coursework, Geographic Information Science 1, TU Dublin, 2026</p>
+      <a class="btn" href="#kerry-detail">View Project</a>
+      <a class="btn" href="https://arcg.is/1TPfb86" target="_blank" rel="noopener">View StoryMap</a>
+      <a class="btn" href="kerry-wind-farm-report.pdf" target="_blank" rel="noopener">Read the report (PDF)</a>
+    </div>
 </article>
 </div>
 
@@ -106,18 +129,31 @@
   <p>This project will use Earth Observation data to assess habitat change and its potential implications for the distribution of the red-capped mangabey (<em>Cercocebus torquatus</em>) in Okomu National Park, Edo State, Nigeria.</p>
   <p><strong>Methods and tools:</strong> Earth Observation and remote sensing, analysed in ArcGIS Pro.</p>
 </section>
-
+<section id="kerry-detail" aria-labelledby="kd">
+  <h2 id="kd">Kerry wind farm suitability: overview</h2>
+  <p>A multi-criteria GIS analysis for a fictional developer, AirWind Ireland Ltd., ranking County Kerry from Low to Very high suitability for onshore wind farms.</p>
+  <ul>
+    <li>Four scored factors (wind speed, slope, land cover and distance to roads), weighted 40, 25, 20 and 15%, respectively, on a 50 m grid in Irish Transverse Mercator (EPSG:2157).</li>
+    <li>Protected sites, unsuitable land cover and buffers around settlements (500 m), airfields (5 km) and the railway (200 m) were excluded, removing 38.81% of the county.</li>
+    <li>The whole workflow is automated in a 28-tool ModelBuilder model, with the county boundary and buffer distances as parameters.</li>
+    <li>Result: 359.7 km² (7.56% of Kerry) ranked Very high, mainly in north Kerry, and 1,577.2 km² ranked High or Very high.</li>
+  </ul>
+  <p><strong>Methods and tools:</strong> ArcGIS Pro, Spatial Analyst, ModelBuilder and raster analysis.</p>
+  <p><a href="https://arcg.is/1TPfb86" target="_blank" rel="noopener">Open the Kerry wind farm StoryMap (ArcGIS Online)</a></p>
+</section>
 </main>
 
 <footer class="site-footer">
   <div class="container">
     <a class="logo" href="home.html" aria-label="AJU, go to Home page">AJU</a>
-    <span>&copy; 2026 Albert Jeremiah Udo</span>
+    <span>Copyright &copy; 2026 Albert Jeremiah Udo</span>
   </div>
 </footer>
 
 
 <script src="nav.js" defer></script>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>↑</button>
+<script src="backtotop.js" defer></script>
 
 </body>
 

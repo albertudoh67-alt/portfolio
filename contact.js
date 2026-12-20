@@ -45,3 +45,14 @@
     form.reset();
   });
 })();
+
+(function () {
+  var form = document.getElementById('contact-form');
+  var box = document.getElementById('message');
+  var count = document.getElementById('msg-count');
+  if (!form || !box || !count) return;
+  function update() { count.textContent = box.value.length + ' / 1000 characters'; }
+  box.addEventListener('input', update);
+  form.addEventListener('reset', function () { setTimeout(update, 0); });
+  update();
+})();

@@ -53,22 +53,54 @@
 </div>
 
 <form class="form" id="contact-form" novalidate>
-  <div class="field">
-    <label for="name">Name (required)</label>
-    <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="name-err">
-    <div class="error-msg" id="name-err"><span class="error-icon" aria-hidden="true">!</span>Please enter your name.</div>
+  <p class="form-intro">Tell me a little about what you have in mind. Fields marked <strong>(required)</strong> must be filled in.</p>
+
+  <fieldset class="form-group">
+    <legend><span class="step" aria-hidden="true">1</span> About you</legend>
+
+    <div class="form-row">
+      <div class="field">
+        <label for="name">Name (required)</label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="Your name" required aria-describedby="name-err">
+        <div class="error-msg" id="name-err"><span class="error-icon" aria-hidden="true">!</span>Please enter your name.</div>
+      </div>
+      <div class="field">
+        <label for="email">Email (required)</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="email-err">
+        <div class="error-msg" id="email-err"><span class="error-icon" aria-hidden="true">!</span>Please enter a valid email address, e.g. name@example.com</div>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="org">Organisation or institution (optional)</label>
+      <input id="org" name="org" type="text" autocomplete="organization" placeholder="e.g. university, agency, NGO">
+    </div>
+  </fieldset>
+
+  <fieldset class="form-group">
+    <legend><span class="step" aria-hidden="true">2</span> What is it about? <span class="opt">(optional)</span></legend>
+    <div class="topics">
+      <label class="topic"><input type="radio" name="topic" value="research"><span>Research collaboration</span></label>
+      <label class="topic"><input type="radio" name="topic" value="gis"><span>GIS and remote sensing</span></label>
+      <label class="topic"><input type="radio" name="topic" value="opportunity"><span>Job or placement</span></label>
+      <label class="topic"><input type="radio" name="topic" value="hello"><span>Just saying hello</span></label>
+    </div>
+  </fieldset>
+
+  <fieldset class="form-group">
+    <legend><span class="step" aria-hidden="true">3</span> Your message</legend>
+    <div class="field">
+      <label for="message">Message (required)</label>
+      <textarea id="message" name="message" maxlength="1000" placeholder="Hello Albert, I'd like to discuss..." required aria-describedby="message-err msg-count"></textarea>
+      <p class="hint" id="msg-count">0 / 1000 characters</p>
+      <div class="error-msg" id="message-err"><span class="error-icon" aria-hidden="true">!</span>Please write a message of at least 10 characters.</div>
+    </div>
+  </fieldset>
+
+  <div class="btn-row">
+    <button class="btn" type="submit">Send message &rarr;</button>
+    <button class="btn-link" type="reset">Clear form</button>
   </div>
-  <div class="field">
-    <label for="email">Email (required)</label>
-    <input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required aria-describedby="email-err">
-    <div class="error-msg" id="email-err"><span class="error-icon" aria-hidden="true">!</span>Please enter a valid email address, e.g. name@example.com</div>
-  </div>
-  <div class="field">
-    <label for="message">Message (required)</label>
-    <textarea id="message" name="message" placeholder="Hello Albert, I'd like to discuss..." required aria-describedby="message-err"></textarea>
-    <div class="error-msg" id="message-err"><span class="error-icon" aria-hidden="true">!</span>Please write a message of at least 10 characters.</div>
-  </div>
-  <button class="btn" type="submit">Send message</button>
   <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
 </form>
 
@@ -89,12 +121,14 @@
 <footer class="site-footer">
   <div class="container">
     <a class="logo" href="home.html" aria-label="AJU, go to Home page">AJU</a>
-    <span>&copy; Albert Jeremiah Udo</span>
+    <span>Copyright &copy; 2026 Albert Jeremiah Udo</span>
   </div>
 </footer>
 
 <script src="nav.js" defer></script>
 <script src="contact.js" defer></script>
+<button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>↑</button>
+<script src="backtotop.js" defer></script>
 
 </body>
 </html>
