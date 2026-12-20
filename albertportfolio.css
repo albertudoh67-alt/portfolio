@@ -409,6 +409,8 @@ section { display: flex; flex-direction: column; gap: 14px; }
 
 .duties { list-style: disc; padding-left: 1.2rem; margin-top: 8px; display: flex; flex-direction: column; gap: 4px; font: 400 .9rem/1.5 var(--font-body); color: var(--bark); }
 
+.btn-row .btn, .btn-row .btn-outline { min-width: 0; }
+
 /* Respect users who prefer less motion */
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; } }
 
